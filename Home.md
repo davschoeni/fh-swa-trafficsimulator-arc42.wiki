@@ -5,8 +5,6 @@ Ziel dieses Projekts ist die Implementierung einer Verkehrssimulation. Eine gena
 
 Mögliches Theorie Modell für die Verkehrssimulation: [Nagel-Schreckenberg-Modell](https://de.wikipedia.org/wiki/Nagel-Schreckenberg-Modell)
 
-Source Code für [http://www.traffic-simulation.de/](http://www.traffic-simulation.de/): [Github Link](https://github.com/movsim/traffic-simulation-de)
-
 ## Aufbau der Dokumentation
 Die Dokumentation ist in folgende Teile aufgeteilt:
 * Architektur Dokumentation
