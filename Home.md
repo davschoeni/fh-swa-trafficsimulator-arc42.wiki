@@ -9,7 +9,6 @@ Mögliches Theorie Modell für die Verkehrssimulation: [Nagel-Schreckenberg-Mode
 Die Dokumentation ist in folgende Teile aufgeteilt:
 * Architektur Dokumentation
 * Design Dokumentation
-* Entwickler Dokumentation
 * Meeting Minutes
 * Doku/Anleitung VehicleHandoverLibrary
 * Architektur-Review der anderen Gruppe
